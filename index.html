@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShieldGuard Pro TN | درع الحماية التونسي المتكامل</title>
+    <style>
+        :root {
+            --tn-red: #E70013;
+            --tn-red-dark: #B8000F;
+            --bg-dark: #0B1120;
+            --card-bg: #131C31;
+            --cyan-neon: #00EBFF;
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg-dark); color: var(--text-main); line-height: 1.6; overflow-x: hidden; }
+        header { background: linear-gradient(90deg, var(--tn-red-dark), var(--tn-red)); padding: 14px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 20px rgba(231, 0, 19, 0.35); position: sticky; top: 0; z-index: 100; }
+        .brand { display: flex; align-items: center; gap: 12px; font-size: 1.35rem; font-weight: 800; }
+        .tn-flag { width: 34px; height: 22px; background: #E70013; border: 1.5px solid #fff; border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; }
+        .tn-flag::before { content: "☪"; color: #E70013; background: #fff; width: 14px; height: 14px; border-radius: 50%; font-size: 10px; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+        .lang-btn { background: rgba(255, 255, 255, 0.18); color: #fff; border: 1px solid rgba(255, 255, 255, 0.4); padding: 6px 16px; border-radius: 20px; cursor: pointer; font-weight: bold; }
+        .lang-btn:hover { background: #fff; color: var(--tn-red); }
+        .hero { text-align: center; padding: 75px 5% 60px; background: radial-gradient(circle at top, rgba(0, 235, 255, 0.12), transparent 60%); }
+        .badge { display: inline-block; background: rgba(0, 235, 255, 0.12); color: var(--cyan-neon); border: 1px solid rgba(0, 235, 255, 0.4); padding: 6px 18px; border-radius: 30px; font-size: 0.9rem; font-weight: bold; margin-bottom: 20px; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 16px; font-weight: 800; }
+        .hero p { color: var(--text-muted); max-width: 720px; margin: 0 auto 35px; font-size: 1.15rem; }
+        .download-box { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+        .btn-download { background: linear-gradient(135deg, #16A34A, #15803D); color: #fff; text-decoration: none; padding: 18px 42px; font-size: 1.2rem; font-weight: 800; border-radius: 12px; box-shadow: 0 8px 25px rgba(22, 163, 74, 0.45); border: 2px solid #4ADE80; transition: 0.2s; display: inline-flex; align-items: center; gap: 12px; }
+        .btn-download:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(74, 222, 128, 0.6); }
+        .sys-req { color: var(--text-muted); font-size: 0.9rem; }
+        .stats-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; margin: 50px auto 0; max-width: 900px; background: var(--card-bg); padding: 22px; border-radius: 14px; border: 1px solid rgba(0, 235, 255, 0.25); }
+        .stat-item { text-align: center; min-width: 180px; }
+        .stat-num { color: var(--cyan-neon); font-size: 1.6rem; font-weight: 800; }
+        .stat-label { color: var(--text-muted); font-size: 0.9rem; }
+        .features { padding: 60px 5%; max-width: 1150px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2rem; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+        .card { background: var(--card-bg); padding: 26px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.08); transition: 0.25s; }
+        .card:hover { border-color: var(--cyan-neon); transform: translateY(-4px); }
+        .card-icon { font-size: 2rem; margin-bottom: 12px; }
+        .card h3 { color: var(--cyan-neon); margin-bottom: 10px; font-size: 1.15rem; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; }
+        footer { text-align: center; padding: 30px 5%; background: #070B14; border-top: 1px solid rgba(255, 255, 255, 0.08); color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand"><span class="tn-flag"></span><span>ShieldGuard Pro TN</span></div>
+        <button class="lang-btn" onclick="toggleLang()" id="langBtn">Français</button>
+    </header>
+    <section class="hero">
+        <div class="badge" id="badgeText">تطوير تونسي 100% | تجربة مجانية لمدة 30 يوماً</div>
+        <h1 id="heroTitle">حماية استباقية شاملة لحاسوبك وبياناتك ومحافظك الرقمية</h1>
+        <p id="heroDesc">أقوى منظومة حماية خفيفة وسريعة لنظام ويندوز 10 و 11، مزودة بأكثر من 1.18 مليون بصمة فيروس، وتحديث سحابي تلقائي، وحماية ذكية ضد فيروسات الفدية وسرقة كلمات المرور والكريبتو.</p>
+        <div class="download-box">
+            <a href="https://github.com" class="btn-download" download>
+                <span>⬇</span><span id="dlBtnText">تحميل ShieldGuard Pro TN مجاناً (30 يوم)</span>
+            </a>
+            <span class="sys-req" id="sysReqText">الإصدار 2.0 | متوافق مع Windows 10 / 11 (64-bit) | حجم الملف: 153 MB</span>
+        </div>
+        <div class="stats-bar">
+            <div class="stat-item"><div class="stat-num">+1,184,000</div><div class="stat-label" id="stat1">بصمة فيروس محدثة سحابياً</div></div>
+            <div class="stat-item"><div class="stat-num">30 <span id="daysWord">يوم</span></div><div class="stat-label" id="stat2">فترة تجريبية مجانية كاملة</div></div>
+            <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label" id="stat3">فحص وتحديث تلقائي في الخلفية</div></div>
+        </div>
+    </section>
+    <section class="features">
+        <h2 class="section-title" id="featTitle">لماذا تختار ShieldGuard Pro TN؟</h2>
+        <div class="grid">
+            <div class="card"><div class="card-icon">🛡️</div><h3 id="f1Title">درع الذاكرة الحي وصد الفدية</h3><p id="f1Desc">يراقب العمليات النشطة في الذاكرة (RAM) ويمنع فيروسات الفدية (Ransomware) من تشفير صورك وملفاتك الشخصية.</p></div>
+            <div class="card"><div class="card-icon">🔐</div><h3 id="f2Title">حماية المتصفحات وكلمات المرور</h3><p id="f2Desc">يمنع برمجيات التجسس من سرقة كلمات المرور المحفوظة وملفات الدخول من متصفحات Chrome و Edge.</p></div>
+            <div class="card"><div class="card-icon">🪙</div><h3 id="f3Title">فحص وحماية محافظ الكريبتو</h3><p id="f3Desc">يتحقق من سلامة عناوين BTC و ETH و USDT و Pi Network ويحمي الحافظة من فيروسات تغيير العناوين.</p></div>
+            <div class="card"><div class="card-icon">📧</div><h3 id="f4Title">مكافحة التصيد وفحص البريد</h3><p id="f4Desc">يكشف الروابط الاحتيالية ورسائل البريد المشبوهة والمرفقات الخبيثة قبل النقر عليها.</p></div>
+            <div class="card"><div class="card-icon">⚡</div><h3 id="f5Title">فحص وتنظيف تلقائي ذكي</h3><p id="f5Desc">ينظف الملفات المؤقتة ومخلفات التتبع تلقائياً لتسريع الحاسوب مع رادار مراقبة صامت في الخلفية.</p></div>
+            <div class="card"><div class="card-icon">🔌</div><h3 id="f6Title">تنظيف فلاشات USB</h3><p id="f6Desc">يزيل فيروسات الاختصارات (Shortcuts) ويعيد إظهار المجلدات المخفية على فلاشات USB بضغطة واحدة.</p></div>
+        </div>
+    </section>
+    <footer><p id="footerText">© 2026 Ciat Informatique - جميع الحقوق محفوظة | ShieldGuard Pro TN</p></footer>
+    <script>
+        let isFr = false;
+        function toggleLang() {
+            isFr = !isFr;
+            document.documentElement.dir = isFr ? "ltr" : "rtl";
+            document.documentElement.lang = isFr ? "fr" : "ar";
+            document.getElementById("langBtn").innerText = isFr ? "عربي" : "Français";
+            document.getElementById("badgeText").innerText = isFr ? "Développé en Tunisie 🇹🇳 | Essai gratuit de 30 jours" : "تطوير تونسي 100% | تجربة مجانية لمدة 30 يوماً";
+            document.getElementById("heroTitle").innerText = isFr ? "Protection proactive complète pour votre PC, vos données et vos portefeuilles" : "حماية استباقية شاملة لحاسوبك وبياناتك ومحافظك الرقمية";
+            document.getElementById("heroDesc").innerText = isFr ? "Antivirus rapide et léger pour Windows 10 & 11 avec plus de 1,18 million de signatures, mises à jour Cloud automatiques et bouclier anti-ransomware." : "أقوى منظومة حماية خفيفة وسريعة لنظام ويندوز 10 و 11، مزودة بأكثر من 1.18 مليون بصمة فيروس، وتحديث سحابي تلقائي، وحماية ذكية ضد فيروسات الفدية وسرقة كلمات المرور والكريبتو.";
+            document.getElementById("dlBtnText").innerText = isFr ? "Télécharger ShieldGuard Pro TN (Gratuit 30 Jours)" : "تحميل ShieldGuard Pro TN مجاناً (30 يوم)";
+            document.getElementById("sysReqText").innerText = isFr ? "Version 2.0 | Compatible Windows 10 / 11 (64-bit) | Taille : 153 Mo" : "الإصدار 2.0 | متوافق مع Windows 10 / 11 (64-bit) | حجم الملف: 153 MB";
+            document.getElementById("stat1").innerText = isFr ? "Signatures virales Cloud" : "بصمة فيروس محدثة سحابياً";
+            document.getElementById("daysWord").innerText = isFr ? "Jours" : "يوم";
+            document.getElementById("stat2").innerText = isFr ? "Essai gratuit complet" : "فترة تجريبية مجانية كاملة";
+            document.getElementById("stat3").innerText = isFr ? "Analyse & mise à jour auto" : "فحص وتحديث تلقائي في الخلفية";
+            document.getElementById("featTitle").innerText = isFr ? "Pourquoi choisir ShieldGuard Pro TN ?" : "لماذا تختار ShieldGuard Pro TN؟";
+            document.getElementById("f1Title").innerText = isFr ? "Bouclier RAM & Anti-Ransomware" : "درع الذاكرة الحي وصد الفدية";
+            document.getElementById("f1Desc").innerText = isFr ? "Surveille la mémoire vive et bloque le chiffrement malveillant de vos fichiers personnels." : "يراقب العمليات النشطة في الذاكرة (RAM) ويمنع فيروسات الفدية (Ransomware) من تشفير صورك وملفاتك الشخصية.";
+            document.getElementById("f2Title").innerText = isFr ? "Protection des Mots de Passe" : "حماية المتصفحات وكلمات المرور";
+            document.getElementById("f2Desc").innerText = isFr ? "Empêche le vol des identifiants et cookies enregistrés sur Chrome et Edge." : "يمنع برمجيات التجسس من سرقة كلمات المرور المحفوظة وملفات الدخول من متصفحات Chrome و Edge.";
+            document.getElementById("f3Title").innerText = isFr ? "Sécurité Portefeuilles Crypto" : "فحص وحماية محافظ الكريبتو";
+            document.getElementById("f3Desc").innerText = isFr ? "Vérifie les adresses BTC, ETH, USDT, Pi Network et protège le presse-papiers." : "يتحقق من سلامة عناوين BTC و ETH و USDT و Pi Network ويحمي الحافظة من فيروسات تغيير العناوين.";
+            document.getElementById("f4Title").innerText = isFr ? "Analyse Emails & Anti-Phishing" : "مكافحة التصيد وفحص البريد";
+            document.getElementById("f4Desc").innerText = isFr ? "Détecte les liens frauduleux et pièces jointes dangereuses avant tout clic." : "يكشف الروابط الاحتيالية ورسائل البريد المشبوهة والمرفقات الخبيثة قبل النقر عليها.";
+            document.getElementById("f5Title").innerText = isFr ? "Nettoyage & Scan Automatique" : "فحص وتنظيف تلقائي ذكي";
+            document.getElementById("f5Desc").innerText = isFr ? "Supprime les fichiers temporaires et surveille le système silencieusement." : "ينظف الملفات المؤقتة ومخلفات التتبع تلقائياً لتسريع الحاسوب مع رادار مراقبة صامت في الخلفية.";
+            document.getElementById("f6Title").innerText = isFr ? "Réparation Clés USB" : "تنظيف فلاشات USB";
+            document.getElementById("f6Desc").innerText = isFr ? "Supprime les virus raccourcis et restaure vos dossiers cachés sur clé USB." : "يزيل فيروسات الاختصارات (Shortcuts) ويعيد إظهار المجلدات المخفية على فلاشات USB بضغطة واحدة.";
+            document.getElementById("footerText").innerText = isFr ? "© 2026 Ciat Informatique - Tous droits réservés | ShieldGuard Pro TN" : "© 2026 Ciat Informatique - جميع الحقوق محفوظة | ShieldGuard Pro TN";
+        }
+    </script>
+</body>
+</html>

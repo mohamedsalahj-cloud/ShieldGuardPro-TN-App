@@ -1,6 +1,6 @@
 {
-  "version": "2.4",
+  "version": "2.5",
     "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.4/ShieldGuardPro_TN_Setup.exe",
-  "notes_ar": "• قائمة جانبية احترافية وشعار حماية ثلاثي الأبعاد مضيء.\n• إضافة أدوات حذف البرامج من الجذور وتصليح الويندوز وفحص الهارد ديسك.\n• حفظ لغة التثبيت تلقائياً و30 يوماً مجانية.",
-  "notes_fr": "• Menu latéral professionnel et bouclier 3D lumineux.\n• Outils avancés : désinstalleur profond, réparation Windows et diagnostic disque.\n• Conservation automatique de la langue et essai gratuit de 30 jours."
+  "notes_ar": "• إضافة قسم الشبكة وقياس سرعة الإنترنت الحقيقية وتنظيف DNS.\n• شعار حماية ثلاثي الأبعاد متحرك وأشرطة تقدم زجاجية ذكية.\n• إضافة خانة بحث سريعة في أداة حذف البرامج من الجذور.",
+  "notes_fr": "• Nouveau module Réseau avec test de vitesse multi-flux et nettoyage DNS.\n• Bouclier 3D animé et barres de progression intelligentes.\n• Recherche instantanée ajoutée au désinstalleur profond."
 }

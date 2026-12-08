@@ -1,5 +1,6 @@
 {
-  "version": "2.6",
-    "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.6/ShieldGuardPro_TN_Setup.exe",
-  "notes_ar": "• إشعارات فحص وتنظيف تلقائية صامتة بدون تكدس النوافذ المنبثقة.\n• مزامنة كاملة للغتين العربية والفرنسية في جميع صفحات البرنامج.\n• تحسين استقرار وتحديث بصمات الفيروسات السحابية.",
-  "notes_fr": "• Notifications silencieuses en arrière-plan sans accumulation de fenêtres.\n• Synchronisation complète des langues (FR/AR) dans toutes les sections.\n• Stabilité améliorée et mise à jour cloud des signatures."
+  "version": "2.7",
+    "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.7/ShieldGuardPro_TN_Setup.exe",
+   "notes_ar": "• شريط مراحل الفحص الخمس التفاعلي في الواجهة الرئيسية.\n• قفل التفعيل ببصمة العتاد (HWID) لمرة واحدة ونافذة إدخال السيريال.\n• درع حماية المتصفح وحظر الإعلانات + قائمة السماح للتطبيقات.\n• إضافة الموقع المباشر على خرائط جوجل (8 باب الخضار، سيدي سفيان).",
+  "notes_fr": "• Barre interactive des 5 étapes d'analyse sur l'écran d'accueil.\n• Verrouillage matériel (HWID) à usage unique et fenêtre d'activation.\n• Bouclier Navigateur & Anti-Pubs + Liste blanche des applications.\n• Localisation directe Google Maps (8 Bab El Khadra, Sidi Sofiane)."
+}

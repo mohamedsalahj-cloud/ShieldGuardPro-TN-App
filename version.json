@@ -1,6 +1,5 @@
 {
-  "version": "2.5",
-    "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.5/ShieldGuardPro_TN_Setup.exe",
-  "notes_ar": "• إضافة قسم الشبكة وقياس سرعة الإنترنت الحقيقية وتنظيف DNS.\n• شعار حماية ثلاثي الأبعاد متحرك وأشرطة تقدم زجاجية ذكية.\n• إضافة خانة بحث سريعة في أداة حذف البرامج من الجذور.",
-  "notes_fr": "• Nouveau module Réseau avec test de vitesse multi-flux et nettoyage DNS.\n• Bouclier 3D animé et barres de progression intelligentes.\n• Recherche instantanée ajoutée au désinstalleur profond."
-}
+  "version": "2.6",
+    "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.6/ShieldGuardPro_TN_Setup.exe",
+  "notes_ar": "• إشعارات فحص وتنظيف تلقائية صامتة بدون تكدس النوافذ المنبثقة.\n• مزامنة كاملة للغتين العربية والفرنسية في جميع صفحات البرنامج.\n• تحسين استقرار وتحديث بصمات الفيروسات السحابية.",
+  "notes_fr": "• Notifications silencieuses en arrière-plan sans accumulation de fenêtres.\n• Synchronisation complète des langues (FR/AR) dans toutes les sections.\n• Stabilité améliorée et mise à jour cloud des signatures."

@@ -1,9 +1,9 @@
 {
-  "version": "2.8",
-  "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.8/ShieldGuardPro_TN_Setup.exe",
-  "sha256": "ecdf76db2180e0099738e2369b878ecb82df1af0b4bf34218182af611dfbd43b",
-  "size": 134804073,
-  "notes_ar": "\u2022 \u062A\u062D\u0633\u064A\u0646\u0627\u062A \u0623\u0645\u0646\u064A\u0629 \u0645\u062A\u0642\u062F\u0645\u0629 \u0648\u062D\u0645\u0627\u064A\u0629 \u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A \u0627\u0644\u0646\u0638\u0627\u0645\u064A\u0629 \u0648\u0627\u0644\u0628\u0631\u0627\u0645\u062C \u0627\u0644\u0645\u0648\u0642\u0651\u0639\u0629.\n\u2022 \u0627\u0644\u062A\u062D\u0642\u0642 \u0627\u0644\u0631\u0642\u0645\u064A \u0645\u0646 \u0627\u0644\u062A\u062D\u062F\u064A\u062B\u0627\u062A \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A\u0629 (RSA-PSS \u002B SHA-256).",
-  "notes_fr": "\u2022 Protection avanc\u00E9e contre l\u0027arr\u00EAt des processus syst\u00E8me et sign\u00E9s.\n\u2022 V\u00E9rification cryptographique des mises \u00E0 jour (RSA-PSS \u002B SHA-256).",
-  "signature": "YscFQsG/bYLZR0\u002Bl5fwy3X2soqoMLu2D9gwIgk5gQOU3\u002BxeRBsbQ\u002BIXVZxRGCimyWnMQdhMl\u002ByoF4z4n6shUHgVAsZjIKsUKvqHXxrnem9wvEqc0AS4AOjxoQyqLsmtYuLWvBpWeHQRF5k4FjeVMPb13Vo2sehO4ePj5udWon5gjIT04lB3G/nj\u002BA3/ugnjG37Q948kG3xPCUtkSCXrFECmyuhtNH1j28dxZUM4lf4K5Uj1Usv\u002By6fxw9D1mku7OpgQvJ1IxVmeHYAmQxriHHduoa/HMYCLC6wqw6bvjiWEXnVbcvTURaZ\u002B1zEMw67Cezkx/jS8eXh4OS/PoIiS75g=="
+    "version":  "2.8.0",
+    "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.8.0/ShieldGuardPro_TN_Setup.exe",
+    "sha256":  "6fab4e774e6efaff7275b132263dff67aececb2dad851ea6b0e052a7de817095",
+    "size":  117379354,
+    "notesAr":  "تحديث أمني شامل v2.8.0: ترخيص موقّع رقمياً، درع متصفح محسّن، وتحديثات آمنة.",
+    "notesFr":  "Mise à jour de sécurité majeure v2.8.0 : licence signée RSA, bouclier navigateur et mises à jour vérifiées.",
+    "signature":  "jr6KfbzcSN0p3YY+GoIGeNCtfbQC2cwdIB5+RdGCOuoLpZRptJIebHVu4y/VUVpUF0OeNRQcL+/QDTR2LJDlrelznvj27/T5eemmNlSffxWOc4sPrCNIwV69+vB/8BmGz9FiZNi0HLcLQJ4cQvJEwcADP0+llIOF3CVhpigKoKodcdV2ukcAM2Uqko/Lo+lSPTm1PE9dBMy9ead47BaEKvjAjpryMFRjqTMwDsQZD1/kU5EK8BgWSnmB+SXnFdkyX6U4VP5aVNFhd9V2gKwjnYhjrGFN4YCbiM0K63UU6FMqH1fuvpHlV1kq5TIT11ZRnJV9N9m1VwqV6Kep4KiS0A=="
 }

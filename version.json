@@ -1,9 +1,9 @@
 {
-    "version":  "v2.8.1",
-    "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/v2.8.0/ShieldGuardPro_TN_Setup.exe",
+    "version":  "2.8.1",
+    "url": "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.8.0/ShieldGuardPro_TN_Setup.exe",
     "sha256":  "6fab4e774e6efaff7275b132263dff67aececb2dad851ea6b0e052a7de817095",
     "size":  117379354,
-    "notesAr":  "تحديث أمني شامل v2.8.1: ترخيص موقّع رقمياً، درع متصفح محسّن، وتحديثات آمنة.",
-    "notesFr":  "Mise à jour de sécurité majeure v2.8.1 : licence signée RSA, bouclier navigateur et mises à jour vérifiées.",
+    "notesAr":  "تحديث أمني شامل 2.8.1: ترخيص موقّع رقمياً، درع متصفح محسّن، وتحديثات آمنة.",
+    "notesFr":  "Mise à jour de sécurité majeure 2.8.1 : licence signée RSA, bouclier navigateur et mises à jour vérifiées.",
     "signature":  "jr6KfbzcSN0p3YY+GoIGeNCtfbQC2cwdIB5+RdGCOuoLpZRptJIebHVu4y/VUVpUF0OeNRQcL+/QDTR2LJDlrelznvj27/T5eemmNlSffxWOc4sPrCNIwV69+vB/8BmGz9FiZNi0HLcLQJ4cQvJEwcADP0+llIOF3CVhpigKoKodcdV2ukcAM2Uqko/Lo+lSPTm1PE9dBMy9ead47BaEKvjAjpryMFRjqTMwDsQZD1/kU5EK8BgWSnmB+SXnFdkyX6U4VP5aVNFhd9V2gKwjnYhjrGFN4YCbiM0K63UU6FMqH1fuvpHlV1kq5TIT11ZRnJV9N9m1VwqV6Kep4KiS0A=="
 }

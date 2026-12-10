@@ -1,9 +1,9 @@
 {
-    "version":  "2.8.1",
+    "version":  "2.8.0",
     "url":  "https://github.com/mohamedsalahj-cloud/ShieldGuardPro-TN-App/releases/download/2.8.0/ShieldGuardPro_TN_Setup.exe",
     "sha256":  "6fab4e774e6efaff7275b132263dff67aececb2dad851ea6b0e052a7de817095",
     "size":  117379354,
-    "notes_ar":  "تحديث أمني شامل v2.8.1: ترخيص موقّع رقمياً، درع متصفح محسّن، وتحديثات آمنة.",
-    "notes_fr":  "Mise à jour de sécurité majeure v2.8.1 : licence signée RSA, bouclier navigateur et mises à jour vérifiées.",
-    "signature":  "scy9rRqXh7cqkYWprPQLWxPe/52igT2KZJS9GkE5G/OpSZ9C39RP860Ucz189BvQ8pZB/ibyaLDGcJ3jrixTa8ci8RbJZqEAzumUSJk1gnaSjQzkzN2SwpwS/Nu4GgkTm5uNjhV2iMXlHeJn0q0oDb+3CtXAb05pGjn0MwaNfArJ5i3b11FQSylwGz1w+p4WwH4qcPbLvAJjOhpR3t7ak52yi2dBqYElmJikTJ7lShfM4D95BZSKL53B0rvjHiLwtHsj6RWAByflUOcbVuOiVnIjPmJ2yLOA4AVMBksbhZNt58jgkKvoVzB76f6SpGpafdVhClYDGhlWM8B7cnCf9w=="
+    "notes_ar":  "تحديث أمني شامل v2.8.0: ترخيص موقّع رقمياً، درع متصفح محسّن، وتحديثات آمنة.",
+    "notes_fr":  "Mise à jour de sécurité majeure v2.8.0 : licence signée RSA, bouclier navigateur et mises à jour vérifiées.",
+    "signature":  "AbluOvzsalQygRjcMlLyjtXnVeK7sCWmtu1/OjNSH3IofPm3Cr0/z/G6SBCYvEfDomgffMT9WRdyrQC52nBbCpkPkj/sd+nX/j5VUbtaFi9cQoscZtRUwe+5BbFMAhk6GpzSwGhMLmz2SpxGpRf7iUkLKTqjhh3z85GAOBAUi49P1hYJtZ77pg3Lsx2uubjoIl6Is3U+FLvENYVeE0nyb8DdpcznM2qjIvi2nyciq4wkqeIIhx0sHuug2I0bEyajAgwx2IGtRCmhlKfhK1MU9aoa3eah7Su/yhfq1shd4THfNpU11jzieS5rF0/VLnjz+AKzArubATS9CAyb4g77aw=="
 }
